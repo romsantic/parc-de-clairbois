@@ -10,7 +10,7 @@
 
 <sub>Tip: <kbd>Ctrl</kbd> + click (<kbd>⌘</kbd> + click on Mac) to open the game in a new tab</sub>
 
-No download, no account, works on desktop and mobile.<br>
+No download, no account. Best played on a computer.<br>
 *The game is in French 🇫🇷*
 
 
@@ -20,23 +20,38 @@ No download, no account, works on desktop and mobile.<br>
 
 ## The game
 
-Clairbois is a small village at the edge of the forest. You start with a single paddock and a handful of farm animals; over the weeks you grow it into a real European wildlife park, and the village grows with you.
+Clairbois is a small village at the edge of the forest. You start with a single paddock and a handful of farm animals; season after season you grow it into a huge wildlife park, from European meadows and forests to the savanna, a tropical greenhouse and a polar pavilion — and the village grows with you, from a hamlet to the *Capital of the Seasons*.
 
 It's a **slow, cozy management game** made to be played a little every day: check on your animals, make a few decisions, come back tomorrow. Time keeps flowing while you're away (up to 30 days are replayed when you return), so a well-run park takes care of itself for a while.
 
 ## Features
 
-- 🐾 **30 species** from farms and European forests: sheep, donkeys, foxes, deer, wolves, beavers, otters, lynx, brown bears, eagles, bison…
-- 🏘️ **A village that levels up** across 6 stages, unlocking new zones, buildings and species, while your dirt paths turn into cobblestones and lit roads
-- 🧑‍🌾 **Staff to hire and assign**: keepers, cleaners, vets, farmers and entertainers, each with a wage to pay
-- 🩺 **Animal health**: diseases (some contagious) treated at the veterinary center as it gets upgraded
+**Your park**
+- 🐾 **49 species**, from sheep and donkeys to wolves, bears, lions, elephants, orcas and polar bears
+- 🗺️ **A big zoo in 7 regions**: meadow, forest, mountain, pond, deep forest, high mountain and savanna
+- ✏️ **Draw your paddocks freely**: click the corners to give them any shape you like, or use the classic rectangle
+- 🛤️ **Build your own paths**, point by point: visitors only see the paddocks linked to the entrance
+- 🚶 **Take a stroll**: drop a little walker on a path, Street View style, and explore your park at visitor height
+
+**Life in the park**
+- 🧑‍🌾 **Staff to hire and assign**: keepers, cleaners, vets, farmers and entertainers
+- 🩺 **Animal health**: diseases, quarantine and a veterinary center with an operating room
+- 🍼 **Births and families**, with reasons shown when no baby comes, and animals you can move between paddocks
 - 🌾 **A working farm** and vegetable garden that feed the pantry
-- 🛤️ **Build your own paths**: visitors only see the paddocks linked to the entrance
-- 🎟️ **Visitors and economy**: set the ticket price, place benches, fountains and food stands, keep the park clean and visitors happy
-- 📜 **Missions** that guide you from your first paddock to a full park
-- 🏆 **40 trophies** to collect, with medals and golden pieces displayed in the park's museum
+
+**Growing bigger**
+- 🏘️ **A village with 10 levels**, laid out along a straight main street, with buildings that can be upgraded up to level 5
+- 🧭 **Expeditions** to the savanna, the tropical forest and the poles, bringing back exotic animals and collections for the museum
+- 🔬 **A laboratory**: research projects, conservation programs and **rare color variants** (white wolf, white donkey…)
+
+**The seasons**
+- 🍂 **Real seasons and weather**: snow in winter, flowers in spring, falling leaves in autumn
+- 🎉 **Festivals**: Easter egg hunts, the village fair, Halloween and Christmas, with stands and decorations
+- ⭐ **Visitor reviews, a park rating** and a regional **contest** against rival parks
+- 📰 **The Clairbois Gazette**, a new issue every morning with weather, village news and reviews
+- 🏆 **Trophies** in 11 families, with medals and golden pieces displayed in the museum
+
 - 🌗 **Day and night cycle** with its own music and ambient sounds
-- 📰 **The Clairbois Gazette** sums up what happened while you were away
 - 💾 **Saved automatically** in your browser
 
 ## Play
@@ -45,20 +60,21 @@ It's a **slow, cozy management game** made to be played a little every day: chec
 
 Your park is stored in your browser, so keep playing on the same device and browser to find it again.
 
-## Roadmap
+## Versions
 
 | Version | Theme | Status |
 |---|---|---|
 | V1 | The first paddocks: economy, village, missions | ✅ Released |
 | V2 | *The village wakes up*: staff, diseases, farm, paths, comfort, trophies | ✅ Released |
-| V3 | *The great discoveries*: expeditions and exotic animals | 🚧 In progress |
-| V4 | Laboratory and rare variants | 🔭 Planned |
-| V5 | Seasons and weather | 🔭 Planned |
-| V6 | Take a stroll through your own park | 🔭 Planned |
+| V3 | *The great discoveries*: expeditions and exotic animals | ✅ Released |
+| V4 | *Science*: laboratory, conservation and rare variants | ✅ Released |
+| V5 | *A stroll through your park*: the big zoo and the walk | ✅ Released |
+| V6 | *The thread of the seasons*: seasons, weather, festivals, reviews, contest | ✅ Released |
+| Final touches | Tidy village, free-shape paddocks, polish | ✅ Released |
 
 ## Built with
 
-Made with [TypeScript](https://www.typescriptlang.org/) and [Three.js](https://threejs.org/), tested with 1,600+ automated tests, and published automatically on GitHub Pages.
+Made with [TypeScript](https://www.typescriptlang.org/) and [Three.js](https://threejs.org/), tested with 3,700 automated tests, and published automatically on GitHub Pages.
 
 ## How it's made
 
@@ -73,6 +89,8 @@ A few models require attribution:
 - *Running Brown Bear* by Google Data Arts Team (CC BY 3.0)
 - *Bobcat* by Poly by Google (CC BY 3.0)
 - *Bizon* by madtrollstudio (CC BY 3.0)
-- *Moose* by Jérémie Louvetz (CC BY-NC 4.0)
+- *Low Poly: Moose - Anim Test* by Ulrik Langvandsbråten (best3deu) (CC BY 4.0)
+- *Polar Bear* by kenchoo (CC BY 4.0)
+- *Killer Whale* by Trouvaille (dashdu) (CC BY 4.0)
 
 Full list with sources and licenses: [CREDITS.md](CREDITS.md). Credits are also shown in-game (Options → Credits).
