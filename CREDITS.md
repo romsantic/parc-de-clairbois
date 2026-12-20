@@ -1,6 +1,6 @@
 # Crédits
 
-Les modèles 3D du jeu sont sous licence **CC0 1.0 (domaine public)**, sauf les quatre modèles de la section « Modèles sous licence CC-BY (attribution obligatoire) » plus bas. Pour les CC0, le crédit n'est pas obligatoire, mais mérité.
+Les modèles 3D du jeu sont sous licence **CC0 1.0 (domaine public)**, sauf les six modèles de la section « Modèles sous licence CC-BY (attribution obligatoire) » plus bas. Pour les CC0, le crédit n'est pas obligatoire, mais mérité.
 
 | Pack | Auteur | Source | Licence | Récupéré le |
 |---|---|---|---|---|
@@ -24,6 +24,7 @@ Les modèles 3D du jeu sont sous licence **CC0 1.0 (domaine public)**, sauf les 
 | Gobkit Free Animal Pack Vol.11 (castor, mouflon) | Gobkit | https://gobkit.com/freebies/animal011/gobkit-animal011-pack.zip | CC0 1.0 | 19/11/2026 |
 | Gobkit Free Animal Pack Vol.12 (cygne) | Gobkit | https://gobkit.com/freebies/animal012/gobkit-animal012-pack.zip | CC0 1.0 | 19/11/2026 |
 | Gobkit Birds Pack (aigle) | Gobkit | https://gobkit.com/freebies/birds/gobkit-birds-pack.zip | CC0 1.0 | 19/11/2026 |
+| Gobkit Free Animal Packs Vol.1, 2 (B), 4, 5, 6, 14, 15 et Birds (zèbre, autruche, hippopotame, lion, éléphant, rhinocéros, ara, toucan, grenouille de verre, singe nasique, gorille, tigre de Sumatra, manchot, macareux, phoque, narval) | Gobkit | https://gobkit.com/freebies | CC0 1.0 | 01/12/2026 |
 | Frog (Poly Pizza) (grenouille) | Quaternius | https://poly.pizza/m/9Z2V8fpazF | CC0 1.0 | 19/11/2026 |
 | Farm Animal Pack (juin 2018) | Quaternius | https://quaternius.com/packs/farmanimal.html | CC0 1.0 | 13/11/2026 |
 
@@ -38,7 +39,9 @@ Ces modèles ne sont pas dans le domaine public : leur auteur doit être cité (
 | Ours brun | Running Brown Bear | Google Data Arts Team | https://poly.pizza/m/Coppphok4P | CC BY 3.0 | 19/11/2026 |
 | Lynx | Bobcat | Poly by Google | https://poly.pizza/m/dKDEjAwfh0I | CC BY 3.0 | 19/11/2026 |
 | Bison d'Europe | Bizon | madtrollstudio | https://poly.pizza/m/RqkLNYPnfx | CC BY 3.0 | 19/11/2026 |
-| Élan | Moose | Jérémie Louvetz | https://skfb.ly/DNrR | CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/) | 19/11/2026 |
+| Élan | Low Poly: Moose - Anim Test | Ulrik Langvandsbråten (best3deu) | https://sketchfab.com/3d-models/low-poly-moose-anim-test-5d274fcdbf2d4e59b6bdc5b9afa66839 | CC BY 4.0 | 01/12/2026 |
+| Ours polaire | Polar Bear | kenchoo | https://sketchfab.com/3d-models/polar-bear-deeb7f4add9f4c36abaacdb73ce3e553 | CC BY 4.0 | 01/12/2026 |
+| Orque | Killer Whale | Trouvaille (dashdu) | https://sketchfab.com/3d-models/killer-whale-63b680d7e58f463a9868ed7bf163094a | CC BY 4.0 | 01/12/2026 |
 
 
 
