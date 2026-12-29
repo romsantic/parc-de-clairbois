@@ -20,21 +20,21 @@ No download, no account. Best played on a computer.<br>
 
 ## The game
 
-Clairbois is a small village at the edge of the forest. You start with a single paddock and a handful of farm animals; season after season you grow it into a huge wildlife park, from European meadows and forests to the savanna, a tropical greenhouse and a polar pavilion — and the village grows with you, from a hamlet to the *Capital of the Seasons*.
+Clairbois is a small village at the edge of the forest. You start with a single paddock and a handful of farm animals; season after season you grow it into a huge wildlife park, from European meadows and forests to the savanna, a tropical greenhouse, a polar pavilion and a glass aquarium — and the village grows with you, from a hamlet to the *Capital of the Seasons*.
 
 It's a **slow, cozy management game** made to be played a little every day: check on your animals, make a few decisions, come back tomorrow. Time keeps flowing while you're away (up to 30 days are replayed when you return), so a well-run park takes care of itself for a while.
 
 ## Features
 
 **Your park**
-- 🐾 **49 species**, from sheep and donkeys to wolves, bears, lions, elephants, orcas and polar bears
+- 🐾 **63 species**, from sheep and donkeys to wolves, bears, lions, elephants, orcas, polar bears and 14 marine animals
 - 🗺️ **A big zoo in 7 regions**: meadow, forest, mountain, pond, deep forest, high mountain and savanna
 - ✏️ **Draw your paddocks freely**: click the corners to give them any shape you like, or use the classic rectangle
 - 🛤️ **Build your own paths**, point by point: visitors only see the paddocks linked to the entrance
 - 🚶 **Take a stroll**: drop a little walker on a path, Street View style, and explore your park at visitor height
 
 **Life in the park**
-- 🧑‍🌾 **Staff to hire and assign**: keepers, cleaners, vets, farmers and entertainers
+- 🧑‍🌾 **Staff to hire and assign**: keepers, marine keepers, cleaners, vets, farmers and entertainers
 - 🩺 **Animal health**: diseases, quarantine and a veterinary center with an operating room
 - 🍼 **Births and families**, with reasons shown when no baby comes, and animals you can move between paddocks
 - 🌾 **A working farm** and vegetable garden that feed the pantry
@@ -42,6 +42,7 @@ It's a **slow, cozy management game** made to be played a little every day: chec
 **Growing bigger**
 - 🏘️ **A village with 10 levels**, laid out along a straight main street, with buildings that can be upgraded up to level 5
 - 🧭 **Expeditions** to the savanna, the tropical forest and the poles, bringing back exotic animals and collections for the museum
+- 🐠 **An aquarium** (village level 9): up to 8 tanks you choose one by one (reef, lagoon, open sea, sea-lion beach), 14 marine species brought back from *Ocean* expeditions — clownfish, manta rays, sea turtles, otters, dolphins… — a glass hall you can stroll through, a fixed-price aquarium ticket, a shelter on rainy days and a seasonal event
 - 🔬 **A laboratory**: research projects, conservation programs and **rare color variants** (white wolf, white donkey…)
 
 **The seasons**
@@ -49,7 +50,7 @@ It's a **slow, cozy management game** made to be played a little every day: chec
 - 🎉 **Festivals**: Easter egg hunts, the village fair, Halloween and Christmas, with stands and decorations
 - ⭐ **Visitor reviews, a park rating** and a regional **contest** against rival parks
 - 📰 **The Clairbois Gazette**, a new issue every morning with weather, village news and reviews
-- 🏆 **Trophies** in 11 families, with medals and golden pieces displayed in the museum
+- 🏆 **Trophies** in 12 families, with medals and golden pieces displayed in the museum
 
 - 🌗 **Day and night cycle** with its own music and ambient sounds
 - 💾 **Saved automatically** in your browser
@@ -71,10 +72,11 @@ Your park is stored in your browser, so keep playing on the same device and brow
 | V5 | *A stroll through your park*: the big zoo and the walk | ✅ Released |
 | V6 | *The thread of the seasons*: seasons, weather, festivals, reviews, contest | ✅ Released |
 | Final touches | Tidy village, free-shape paddocks, polish | ✅ Released |
+| V7 | *The aquarium*: marine tanks, 14 sea animals, a glass hall to stroll through | ✅ Released |
 
 ## Built with
 
-Made with [TypeScript](https://www.typescriptlang.org/) and [Three.js](https://threejs.org/), tested with 3,700 automated tests, and published automatically on GitHub Pages.
+Made with [TypeScript](https://www.typescriptlang.org/) and [Three.js](https://threejs.org/), tested with over 3,800 automated tests, and published automatically on GitHub Pages.
 
 ## How it's made
 
