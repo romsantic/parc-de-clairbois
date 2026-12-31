@@ -1,6 +1,6 @@
 # Crédits
 
-Les modèles 3D du jeu sont sous licence **CC0 1.0 (domaine public)**, sauf les six modèles de la section « Modèles sous licence CC-BY (attribution obligatoire) » plus bas. Pour les CC0, le crédit n'est pas obligatoire, mais mérité.
+Les modèles 3D du jeu sont sous licence **CC0 1.0 (domaine public)**, sauf les neuf modèles de la section « Modèles sous licence CC-BY (attribution obligatoire) » plus bas. Pour les CC0, le crédit n'est pas obligatoire, mais mérité.
 
 | Pack | Auteur | Source | Licence | Récupéré le |
 |---|---|---|---|---|
@@ -25,6 +25,7 @@ Les modèles 3D du jeu sont sous licence **CC0 1.0 (domaine public)**, sauf les 
 | Gobkit Free Animal Pack Vol.12 (cygne) | Gobkit | https://gobkit.com/freebies/animal012/gobkit-animal012-pack.zip | CC0 1.0 | 19/11/2026 |
 | Gobkit Birds Pack (aigle) | Gobkit | https://gobkit.com/freebies/birds/gobkit-birds-pack.zip | CC0 1.0 | 19/11/2026 |
 | Gobkit Free Animal Packs Vol.1, 2 (B), 4, 5, 6, 14, 15 et Birds (zèbre, autruche, hippopotame, lion, éléphant, rhinocéros, ara, toucan, grenouille de verre, singe nasique, gorille, tigre de Sumatra, manchot, macareux, phoque, narval) | Gobkit | https://gobkit.com/freebies | CC0 1.0 | 01/12/2026 |
+| Gobkit Free Animal Packs Vol.1, 5, 6 et Birds (ornithorynque, koala, diable de Tasmanie, tigre du Bengale, viscache = Chinchilla, paon) | Gobkit | https://gobkit.com/freebies | CC0 1.0 | 30/12/2026 |
 | Frog (Poly Pizza) (grenouille) | Quaternius | https://poly.pizza/m/9Z2V8fpazF | CC0 1.0 | 19/11/2026 |
 | Farm Animal Pack (juin 2018) | Quaternius | https://quaternius.com/packs/farmanimal.html | CC0 1.0 | 13/11/2026 |
 
@@ -32,7 +33,9 @@ Soutenir l'auteur : https://www.patreon.com/quaternius
 
 ## Modèles sous licence CC-BY (attribution obligatoire)
 
-Ces modèles ne sont pas dans le domaine public : leur auteur doit être cité (ici et dans l'écran Crédits du volet Options). Ils ont été réduits (textures et géométrie allégées) pour le jeu.
+Ces modèles ne sont pas dans le domaine public : leur auteur doit être cité (ici et dans l'écran Crédits du volet Options). Ils ont tous été modifiés pour le jeu : allégés et adaptés (textures, géométrie, animations et noms de clips, orientation, selon le modèle).
+
+Licences : [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) — https://creativecommons.org/licenses/by/3.0/ ; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — https://creativecommons.org/licenses/by/4.0/
 
 | Animal | Titre | Auteur | Source | Licence | Récupéré le |
 |---|---|---|---|---|---|
@@ -41,7 +44,10 @@ Ces modèles ne sont pas dans le domaine public : leur auteur doit être cité (
 | Bison d'Europe | Bizon | madtrollstudio | https://poly.pizza/m/RqkLNYPnfx | CC BY 3.0 | 19/11/2026 |
 | Élan | Low Poly: Moose - Anim Test | Ulrik Langvandsbråten (best3deu) | https://sketchfab.com/3d-models/low-poly-moose-anim-test-5d274fcdbf2d4e59b6bdc5b9afa66839 | CC BY 4.0 | 01/12/2026 |
 | Ours polaire | Polar Bear | kenchoo | https://sketchfab.com/3d-models/polar-bear-deeb7f4add9f4c36abaacdb73ce3e553 | CC BY 4.0 | 01/12/2026 |
-| Orque | Killer Whale | Trouvaille (dashdu) | https://sketchfab.com/3d-models/killer-whale-63b680d7e58f463a9868ed7bf163094a | CC BY 4.0 | 01/12/2026 |
+| Orque | Killer Whale | Abner Wu, dit Trouvaille (dashdu) | https://sketchfab.com/3d-models/killer-whale-63b680d7e58f463a9868ed7bf163094a | CC BY 4.0 | 01/12/2026 |
+| Léopard des neiges | snow leopard | blam | https://sketchfab.com/3d-models/b8fc5deadcf3452d94ae96806657e09d | CC BY 4.0 | 31/12/2026 |
+| Manul | Chubby Pallas Cat Rigged and Animated | DreamNoms | https://sketchfab.com/3d-models/9f9122ec0c2340c5a5ce9db4aef8b3f7 | CC BY 4.0 | 31/12/2026 |
+| Macaque | PS1 Japanese Macaque (Snow Monkey) | uosew | https://sketchfab.com/3d-models/ab43f905bcc545808ff8b797ff92eda8 | CC BY 4.0 | 31/12/2026 |
 
 
 
